@@ -6,11 +6,10 @@
 One clock signal equal to bitrate x8 is required
 
 # Slave
-Two clocks are required
-* Bitrate x8 clock
-* Bitrate clock (from the same PLL)
+One PLL clock is required
+* Bitrate x8 clock, clock input is bitrate div 2
 
-Bitrate minum is PLL clock in rate minimum x2
+Bitrate minimum is PLL clock in rate minimum x2
 
 Minimum bitrate
 * Lattice: 36 Mbit/s
