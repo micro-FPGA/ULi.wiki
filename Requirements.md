@@ -10,7 +10,7 @@ Two clocks are required
 * Bitrate x8 clock
 * Bitrate clock (from the same PLL)
 
-Bitrate minumu is PLL clock in rate minimum x2
+Bitrate minum is PLL clock in rate minimum x2
 
 Minimum bitrate
 * Lattice: 36 Mbit/s
