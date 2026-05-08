@@ -1,4 +1,4 @@
-#Generic requirements
+# Generic requirements
 * One I/O pin (with enabled weak pulldown on master)
 * One PLL
 
