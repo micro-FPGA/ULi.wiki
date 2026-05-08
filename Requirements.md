@@ -1,3 +1,7 @@
+#Generic requirements
+* One I/O pin (with enabled weak pulldown on master)
+* One PLL
+
 # Master
 One clock signal equal to bitrate x8 is required
 
